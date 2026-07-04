@@ -1,0 +1,652 @@
+[12-May-2025 10:12:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[12-May-2025 10:12:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[12-May-2025 10:12:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[12-May-2025 10:12:14 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[12-May-2025 10:12:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[12-May-2025 10:12:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[12-May-2025 10:12:16 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[12-May-2025 10:12:18 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[12-May-2025 10:12:24 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[12-May-2025 10:12:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[12-May-2025 10:12:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[12-May-2025 10:12:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[12-May-2025 16:34:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[12-May-2025 16:34:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[12-May-2025 16:34:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[12-May-2025 16:35:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[12-May-2025 16:48:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[12-May-2025 16:48:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[12-May-2025 16:48:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[12-May-2025 16:48:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[12-May-2025 16:51:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[12-May-2025 16:51:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[12-May-2025 16:51:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[12-May-2025 16:51:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[12-May-2025 16:52:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php:21
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produksi->index()
+#1 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#2 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php on line 21
+[12-May-2025 16:52:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function num_rows() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php:59
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/controllers/produk_grade.php(58): Produk_grade_model->count_allstok_store('', Array)
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produk_grade->search('0')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php on line 59
+[12-May-2025 16:53:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[12-May-2025 16:53:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[12-May-2025 16:53:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[12-May-2025 16:53:22 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[12-May-2025 16:55:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[12-May-2025 16:55:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[12-May-2025 16:55:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[12-May-2025 16:55:57 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[12-May-2025 17:05:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/pp_model.php:118
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/pp.php(471): Pp_model->get_produk_pp('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Pp->get_produk_pp('read')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/pp_model.php on line 118
+[12-May-2025 17:05:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/pp_model.php:80
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/pp.php(76): Pp_model->get_limit_data(20, 0, '', Array, 'DESC')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Pp->search('0')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/pp_model.php on line 80
+[13-May-2025 13:50:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[13-May-2025 13:50:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[13-May-2025 13:50:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[13-May-2025 13:50:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[18-May-2025 18:24:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[18-May-2025 18:24:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[18-May-2025 18:24:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[18-May-2025 18:24:50 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[20-May-2025 18:42:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[20-May-2025 18:42:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[20-May-2025 18:42:11 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[20-May-2025 18:42:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[20-May-2025 18:48:23 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[20-May-2025 18:48:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[20-May-2025 18:48:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[20-May-2025 18:48:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[20-May-2025 18:49:49 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[20-May-2025 18:49:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[20-May-2025 18:49:51 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[20-May-2025 18:49:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[20-May-2025 18:55:15 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function row() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/merek_model.php:24
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/merek.php(95): Merek_model->get_by_id('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Merek->read()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/merek_model.php on line 24
+[20-May-2025 18:55:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function row() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/merek_model.php:24
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/merek.php(95): Merek_model->get_by_id('yk0002')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Merek->read()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/merek_model.php on line 24
+[21-May-2025 11:22:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function row() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/merek_model.php:24
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/merek.php(95): Merek_model->get_by_id('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Merek->read()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/merek_model.php on line 24
+[21-May-2025 12:04:26 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/pp_model.php:118
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/pp.php(471): Pp_model->get_produk_pp('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Pp->get_produk_pp('read')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/pp_model.php on line 118
+[21-May-2025 12:04:30 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/pp_model.php:118
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/pp.php(471): Pp_model->get_produk_pp('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Pp->get_produk_pp()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/pp_model.php on line 118
+[26-May-2025 10:53:03 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function num_rows() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php:59
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/controllers/produk_grade.php(58): Produk_grade_model->count_allstok_store('', Array)
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produk_grade->search('0')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php on line 59
+[26-May-2025 10:53:31 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function num_rows() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php:59
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/controllers/produk_grade.php(58): Produk_grade_model->count_allstok_store('', Array)
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produk_grade->search('0')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php on line 59
+[26-May-2025 10:53:33 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function num_rows() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php:59
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/controllers/produk_grade.php(58): Produk_grade_model->count_allstok_store('', Array)
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produk_grade->search('0')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php on line 59
+[26-May-2025 10:53:34 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function num_rows() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php:59
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/controllers/produk_grade.php(58): Produk_grade_model->count_allstok_store('', Array)
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produk_grade->search('0')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php on line 59
+[26-May-2025 10:53:46 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function num_rows() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php:59
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/controllers/produk_grade.php(58): Produk_grade_model->count_allstok_store('', Array)
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produk_grade->search('0')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php on line 59
+[26-May-2025 10:53:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php:21
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produksi->index()
+#1 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#2 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php on line 21
+[26-May-2025 10:53:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function num_rows() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php:59
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/controllers/produk_grade.php(58): Produk_grade_model->count_allstok_store('', Array)
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produk_grade->search('0')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php on line 59
+[26-May-2025 10:53:58 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[26-May-2025 10:54:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[26-May-2025 10:54:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[26-May-2025 10:54:02 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[27-May-2025 09:06:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[27-May-2025 09:06:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[27-May-2025 09:06:19 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[27-May-2025 09:06:21 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[28-May-2025 09:23:25 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[28-May-2025 09:23:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[28-May-2025 09:23:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[28-May-2025 09:23:28 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[28-May-2025 09:26:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[28-May-2025 09:26:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[28-May-2025 09:26:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[28-May-2025 09:26:39 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[28-May-2025 09:35:43 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php:21
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produksi->index()
+#1 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#2 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php on line 21
+[28-May-2025 09:35:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php:21
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produksi->index()
+#1 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#2 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php on line 21
+[28-May-2025 09:35:47 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php:21
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produksi->index()
+#1 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#2 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php on line 21
+[18-Jun-2025 07:01:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1790
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(618): Home_model->get_saldo('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_saldo_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1790
+[18-Jun-2025 07:01:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1812
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(672): Home_model->get_hutang('')
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_hutang_iframe()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1812
+[18-Jun-2025 07:01:04 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:84
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(388): Home_model->slow_moving()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 84
+[18-Jun-2025 07:01:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function cal_days_in_month() in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php:1844
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/controllers/home.php(506): Home_model->acc_target()
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Home->get_top_five()
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/models/home_model.php on line 1844
+[18-Jun-2025 07:01:48 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function result() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php:21
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produksi->index()
+#1 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#2 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produksi/controllers/produksi.php on line 21
+[18-Jun-2025 07:01:52 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function num_rows() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php:59
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/controllers/produk_grade.php(58): Produk_grade_model->count_allstok_store('', Array)
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produk_grade->search('0')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php on line 59
+[18-Jun-2025 07:02:00 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function num_rows() on bool in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php:59
+Stack trace:
+#0 /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/controllers/produk_grade.php(58): Produk_grade_model->count_allstok_store('', Array)
+#1 /home2/kas37137/demo.kasiroke.com/erp/system/core/CodeIgniter.php(359): Produk_grade->search('0')
+#2 /home2/kas37137/demo.kasiroke.com/erp/index.php(288): require_once('/home2/kas37137...')
+#3 {main}
+  thrown in /home2/kas37137/demo.kasiroke.com/erp/application/modules/produk_grade/models/produk_grade_model.php on line 59
